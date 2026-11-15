@@ -2,9 +2,22 @@
 
 Analyst Bench is a benchmark for AI analyst agents on realistic product-analytics questions. Each agent gets a business request, a synthetic mobile-game data warehouse in DuckDB and 20 minutes. It must answer in a structured `answer.json` plus a short memo, and save the code that reproduces its numbers.
 
-This repository publishes **Pilot-1**: four agent products, nine tasks, two independent attempts per task. It includes the task statements, the evaluation harness, the judging protocol, the results and the dashboard. The answer key is withheld so the task set stays usable for future rounds (see [What is not published](#what-is-not-published)).
+This repository publishes **Pilot-1** in full (four agent products, nine tasks, two independent attempts per task) and the **Pilot-2** report ([below](#pilot-2-november-2026-opportunity-discovery)). It includes the task statements, the evaluation harness, the judging protocol, the results and the dashboard. The answer key is withheld so the task set stays usable for future rounds (see [What is not published](#what-is-not-published)).
 
 **Dashboard:** [`docs/index.html`](docs/index.html). Serve it with GitHub Pages, or open it locally.
+
+## Pilot-2 (November 2026): opportunity discovery
+
+Pilot-2 asked the same four agent products (newer versions) to find business opportunities in a new synthetic warehouse, size the evidence and propose a next step: four open-ended tasks, two attempts each, 30 minutes per attempt, judged by a shared GPT, Claude and Grok panel. **AI-judged; no human adjudication.**
+
+| Product | Delivered | Score /100, all 8 slots | Completed only | Median time |
+|---|---:|---:|---:|---:|
+| Codex | 8/8 | 78.4 | 78.4 | 1,192 s |
+| Claude Code | 8/8 | 73.3 | 73.3 | 321 s |
+| Antigravity | 8/8 | 69.4 | 69.4 | 719 s |
+| Grok Build | 1/8 | 29.4 | 80.0 (1 run) | 1,800 s |
+
+The agents found supported opportunities; their weaker boundary was deciding what an observation justified. The top-three order changes when any one judge is left out, so read it as a comparison of behavior, not a definitive ranking. Grok Build's score mostly reflects runs that reached the time limit. Report: [`pilot2/REPORT.md`](pilot2/REPORT.md); methods: [`pilot2/METHODS.md`](pilot2/METHODS.md). Pilot-2's tasks, data and answer key are not published, so the round can be reused.
 
 ## Pilot-1 results
 

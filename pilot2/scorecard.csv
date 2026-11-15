@@ -1,0 +1,5 @@
+product,delivery_success,scheduled,score_all_scheduled,score_completed,completed,capacity_recall,certainty_flags,ranked_items,median_seconds
+Codex,8,8,78.375,78.375,8,0.403125,0,22,1192.1835
+Claude Code,8,8,73.25,73.25,8,0.325,7,23,321.3365
+Antigravity,8,8,69.4375,69.4375,8,0.39375,17,30,719.361
+Grok Build,1,8,29.375,80.0,1,0.090625,3,10,1800.0
